@@ -1,0 +1,64 @@
+= THE TRINITY OF EXCELLENCE: COMMAND MANUAL
+"Master the tools, dominate the Arena."
+
+== I. THE CORE ENGINE (THE CLOCKWORK)
+The "Supply Line" that moves tasks from raw ideas to completed victories.
+
+  SCRIPT NAME             ACTION                         OUTPUT / HORIZON
+  ---------------------   ----------------------------   --------------------------
+  triage-inbox-tasks      Sort raw ideas into projects   Project Roadmaps [ ]
+  process-tasks           Select weekly commitments      Project Roadmaps [>]
+  generate-weekly-goals   LOCK SUNDAY SNAPSHOT           current-week-focus.rdoc
+  generate-flight-deck    Update Global GPS View         flight-deck.rdoc
+  prime-day               Deploy Daily Scroll            todays-strikes.rdoc
+  strike-complete         EXECUTE & CASCADE SYNC         Global Status [x] / [w]
+  process-waiting-on      Restore blocked momentum       Sync Roadmap -> Weekly
+  sync-project-progress   Recalculate Project Health     Roadmap Stats
+  weekly-review           SECURE TELEMETRY & LOG         Integrity Streak %
+  view-perf-streak        Display Motivation/Velocity    Historical Performance
+  waiting-on              Display all waiting tasks      Terminal View
+
+== II. COGNITIVE STRATEGY (THE MODES)
+Align your mental energy with the nature of the task.
+
+* **SHU (Learning)**: High-intensity Deep Work. Focus on expanding capability.
+* **HA (Practice)**: Deliberate repetition. Pushing boundaries.
+* **RI (Performance)**: High-pressure execution. Mocking the real fight.
+
+== III. ALLOCATION MATRIX (THE BUDGET)
+
+  STATUS      VELOCITY     ZONE       DESCRIPTION
+  ----------  -----------  ---------  -----------------------------------------
+  CRITICAL    SPRINT       ZONE A     Imminent deadline. Failure is fatal.
+  ACTIVE      STEADY       ZONE B     High-impact growth. Rhythmic progress.
+  MAINT.      SLOW BURN    ZONE B/C   Day Job / Sustenance. Do not slip.
+  DORMANT     INERT        --         Parked. No energy allocated this week.
+
+== IV. ENERGY ZONES (THE POWER OF ENGAGEMENT)
+
+* **ZONE A**: Peak mental clarity. Use for: [DEEP STRIKES / SHU / RI].
+* **ZONE B**: Routine cognitive work. Use for: [SHALLOW / STEADY / HA].
+* **ZONE C**: Brain-fog/Fatigue. Use for: [ADMIN / MAINTENANCE].
+* **ZONE D**: Strategic rest. Use for: [RENEWAL / PIVOTING].
+
+== V. TASK STATE SYMBOLOGY
+
+  [ ]  ->  TODO      (Backlog; strictly "Not Now")
+  [>]  ->  STRIKE    (Committed for this week; counts toward "Planned")
+  [x]  ->  DONE      (Victory; counts toward "Finished")
+  [w]  ->  WAITING   (Blocked; excluded from Success % math)
+
+== VI. FILE ARCHITECTURE
+
+  .
+  ├── direction-WHAT-areas-proj   # "THE FORGE" (Roadmaps)
+  ├── strategy-HOW-Timeline       # "THE GPS" (Flight-Deck)
+  ├── focus-NOW-execution         # "THE ARENA" (Weekly/Daily)
+  └── wheels-of-life-ENGINE       # "THE CLOCKWORK" (Scripts)
+
+== VII. THE RITUAL OF SUNDAY (SEQUENCE)
+
+1. +sync-project-progress+ : Calibrate Roadmap health.
+2. +generate-flight-deck+  : Update the Global GPS.
+3. +weekly-review+         : *SECURE TELEMETRY*.
+4. +generate-weekly-goals+ : (Monday) Forge the new Supply Line.
