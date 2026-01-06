@@ -4,55 +4,65 @@
 == I. THE DAILY BATTLE RHYTHM (Tactical)
 Purpose: To win the day through focused execution and real-time synchronization.
 
-* **05:00 | THE DEPLOYMENT**
-  Run +prime-day --pick+. Select 3–5 "Strikes" from your Weekly Focus. This populates +todays-strikes.rdoc+. This is your only target for the day.
+<b>05:00 | THE DEPLOYMENT</b>
+  Run <b>prime-day --pick</b>. Select 3-5 "Strikes" from your Weekly Focus.
+  This populates <b>todays-strikes.rdoc</b>. This is your only target for the day.
 
-* **DURING THE DAY | THE ENGAGEMENT**
-  * *When a task is won*: Run +strike-complete+. Logic: This triggers the "Horizon Cascade," updating Roadmap, Weekly, and Daily files.
-  * *When a task is blocked*: Run +strike-complete+ and select +[w]+.
-  * *When a new idea hits*: Use +create-task+ to dump it into the Inbox. Do not process it now.
+<b>DURING THE DAY | THE ENGAGEMENT</b>
+  * *When a task is won*: Run <b>strike-complete</b>.
+    Logic: Triggers the "Horizon Cascade" (Roadmap -> Weekly -> Daily).
+  * *When a task is blocked*: Run <b>strike-complete</b> and select <b>[w]</b>.
+  * *When a new idea hits*: Use <b>create-task</b> to dump it into the Inbox.
 
-* **17:00 | THE CLOSURE**
-  Run +daily-review+. Reflect on "Wins" and "Friction." Ensure all work from the Daily Scroll is synced.
+<b>17:00 | THE CLOSURE</b>
+  Run <b>daily-review</b>. Reflect on "Wins" and "Friction."
+  Ensure all work from the Daily Scroll is synced.
 
 == II. THE WEEKEND CALIBRATION (Strategic)
 Purpose: To audit the past and forge the future supply line.
 
-* **SATURDAY | THE PIVOT**
-  Run +radar-top-nextaction+. Look for "Needle Movers." If you are behind, decide now to "Defer" (move [>] to [ ]) tasks to protect Success %.
+<b>SATURDAY | THE PIVOT</b>
+  Run <b>radar-top-nextaction</b>. Look for "Needle Movers."
+  If behind, "Defer" (move [>] to [ ]) tasks to protect Success %.
 
-* **SUNDAY EVENING | THE RITUAL**
-  1. +sync-project-progress+ : Calibrate roadmap math and percentage bars.
-  2. +generate-flight-deck+ : View the "GPS." Are you spending energy in the right Spheres?
-  3. +weekly-review+ : THE MOMENT OF TRUTH. Face your Success % and archive the log.
-  4. +triage-inbox-tasks+ : Clear the week's captured ideas into their project roadmaps.
+<b>SUNDAY EVENING | THE RITUAL</b>
+  1. <b>sync-project-progress</b> : Calibrate roadmap math and percentage bars.
+  2. <b>generate-flight-deck</b>   : View the "GPS" Sphere alignment.
+  3. <b>weekly-review</b>          : THE MOMENT OF TRUTH. Archive the log.
+  4. <b>triage-inbox-tasks</b>     : Clear the week's ideas into roadmaps.
 
-* **MONDAY MORNING | THE HARVEST**
-  1. +process-tasks+ : Select new [>] strikes for the upcoming week.
-  2. +generate-weekly-goals+ : Forge the new +current-week-focus.rdoc+. 
+<b>MONDAY MORNING | THE HARVEST</b>
+  1. <b>process-tasks</b>          : Select new [>] strikes for the upcoming week.
+  2. <b>generate-weekly-goals</b>  : Forge the new <b>current-week-focus.rdoc</b>.
      *Note*: This locks your # STAT_SUNDAY_COMMIT for the week.
 
 == III. THE NEWCOMER'S ONBOARDING (A 3-Day Scenario)
 
 === DAY 1: THE BLUEPRINT
-* You have a goal: "Pass Notary Exam."
-* *Action*: Run +create-project+ -> +p18-notary-exam+.
-* *Action*: Open the Roadmap and add 10 tasks as [ ]. You have built the "Forge."
+  * Goal: "Pass Notary Exam."
+  * *Action*: Run <b>create-project</b> -> <b>p18-notary-exam</b>.
+  * *Action*: Open the Roadmap and add 10 tasks as [ ].
 
 === DAY 2: THE COMMITMENT
-* *Action*: Run +process-tasks+. Pick 3 tasks and mark them [>].
-* *Action*: Run +generate-weekly-goals+.
-* *Result*: Your "Contract" is signed. The system expects 3 victories this week.
+  * *Action*: Run <b>process-tasks</b>. Pick 3 tasks and mark them [>].
+  * *Action*: Run <b>generate-weekly-goals</b>.
+  * *Result*: Your "Contract" is signed. The system expects 3 victories.
 
 === DAY 3: THE STRIKE
-* *Action*: Run +prime-day --pick+. Select 1 task for today.
-* *Action*: Complete the work and run +strike-complete+.
-* *Result*: You witness the "Trinity Sync." Your progress is recorded at every level.
+  * *Action*: Run <b>prime-day --pick</b>. Select 1 task for today.
+  * *Action*: Complete the work and run <b>strike-complete</b>.
+  * *Result*: You witness the "Trinity Sync" across all files.
 
 == IV. DOCTRINAL BEST PRACTICES
 
-PROTECT THE BASELINE:: Only run +generate-weekly-goals+ once at the start of the week to set your Sunday Commitment. Use the scripts to update status mid-week.
+PROTECT THE BASELINE ::
+  Only run <b>generate-weekly-goals</b> once at the start of the week.
+  Use mid-week scripts for status updates to maintain telemetry integrity.
 
-THE "WAITING" ETIQUETTE:: If a task is blocked by someone else, move it to [w]. It stops the clock and removes it from your Success % calculation.
+THE "WAITING" ETIQUETTE ::
+  If a task is blocked by someone else, move it to [w].
+  This removes it from your Success % calculation. You are only judged on what you control.
 
-ZONE-BASED EXECUTION:: Match the task difficulty (Shu/Ha/Ri) to your Energy Zone (A/B/C). Never attempt a [SHU] Deep Strike in [ZONE C] (Fatigue).
+ZONE-BASED EXECUTION ::
+  Match task difficulty (Shu/Ha/Ri) to Energy Zone (A/B/C).
+  Never attempt a [SHU] Deep Strike in [ZONE C] (Fatigue).
